@@ -17,7 +17,7 @@ Your objective is to survive for as long as possible by collecting apples and gr
 
 ### Endless Mode Gameplay
 
-![Endless Mode Gameplay](Screenshot/EndlessModeGameplay.png)
+![Endless Mode Gameplay](Screenshots/EndlessModeGameplay.png)
 
 ---
 
@@ -37,7 +37,7 @@ This mode focuses on completing objectives while adapting to the increasing diff
 
 ### Adventure Mode Gameplay
 
-![Adventure Mode Gameplay](Screenshot/AdventureModeGameplay.png)
+![Adventure Mode Gameplay](Screenshots/AdventureModeGameplay.png)
 
 ---
 
@@ -45,7 +45,7 @@ This mode focuses on completing objectives while adapting to the increasing diff
 
 Players can choose between Endless Mode and Adventure Mode before starting the game.
 
-![Main Menu](Screenshot/MainMenu.png)
+![Main Menu](Screenshots/MainMenu.png)
 
 ---
 
@@ -114,31 +114,31 @@ If the current score is higher, the saved high score is updated automatically.
 
 ## Main Menu
 
-![Main Menu](Screenshot/MainMenu.png)
+![Main Menu](Screenshots/MainMenu.png)
 
 ---
 
 ## Endless Mode
 
-![Endless Mode Gameplay](Screenshot/EndlessModeGameplay.png)
+![Endless Mode Gameplay](Screenshots/EndlessModeGameplay.png)
 
 ---
 
 ## Adventure Mode
 
-![Adventure Mode Gameplay](Screenshot/AdventureModeGameplay.png)
+![Adventure Mode Gameplay](Screenshots/AdventureModeGameplay.png)
 
 ---
 
 ## Endless Mode - Game Over
 
-![Game Over](Screenshot/Gameover.png)
+![Game Over](Screenshots/Gameover.png)
 
 ---
 
 ## Adventure Mode - Victory Screen
 
-![Victory Screen](Screenshot/AdventureModeGameover.png)
+![Victory Screen](Screenshots/AdventureModeGameover.png)
 
 ---
 
