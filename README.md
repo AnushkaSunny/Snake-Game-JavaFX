@@ -157,22 +157,6 @@ If the current score is higher, the saved high score is updated automatically.
 
 ---
 
-# How to Run
-
-1. Clone the repository.
-
-```bash
-git clone https://github.com/yourusername/Snake-Game-JavaFX.git
-```
-
-2. Open the project in IntelliJ IDEA.
-
-3. Build the Maven project.
-
-4. Run the application.
-
----
-
 # Future Improvements
 
 - 🔊 Sound effects
